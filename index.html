@@ -27,7 +27,7 @@
       <nav id="site-nav" aria-label="Navegación principal">
         <a href="#vitrina">Vehículos</a><a href="#taller">Mi taller</a><a href="#servicios">Servicios</a><a href="#sedes">Sedes</a>
       </nav>
-      <a class="nav-contact" href="#contacto"><i data-icon="chat"></i><span>Contacto</span></a>
+      <a class="nav-contact" href="#contacto" aria-label="Contacto"><i data-icon="chat"></i><span>Contacto</span></a>
       <button class="nav-toggle iconbtn" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Abrir menú"><i data-icon="menu"></i></button>
     </div>
   </header>
@@ -73,7 +73,8 @@
         <p id="result-count" class="sr-only" aria-live="polite"></p>
         <div class="cards" id="cars"></div>
         <div id="empty" class="empty" hidden><i data-icon="search"></i><h3>Sin coincidencias</h3><p id="empty-text"></p><button type="button" class="btn outline" id="reset">Ver todos los vehículos</button></div>
-        <p class="catalog-note">Selección de referencia. Confirma precio y disponibilidad con Autolarte.</p>
+        <div class="catalog-footer"><p class="catalog-note">Selección de referencia. Confirma precio y disponibilidad con Autolarte.</p>
+          <div class="inventory-links" aria-label="Catálogos oficiales"><a href="https://www.autolartechevrolet.co/" target="_blank" rel="noopener">Todos los nuevos <i data-icon="external"></i></a><a href="https://autolarte.com.co/usados/" target="_blank" rel="noopener">Inventario de usados <i data-icon="external"></i></a></div></div>
         <noscript><p>Consulta los <a href="https://autolarte.com.co/usados/">usados de Autolarte</a> y la <a href="https://www.autolartechevrolet.co/">vitrina Chevrolet</a>.</p></noscript>
       </div>
     </section>
