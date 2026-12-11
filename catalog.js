@@ -1,0 +1,90 @@
+// Selección editorial de referencias publicadas por Autolarte.
+// El precio de los usados es el observado en la ficha del vehículo, en COP.
+window.vehicles = [
+  {
+    id: "tracker-rs",
+    brand: "Chevrolet",
+    name: "Tracker RS",
+    condition: "Nuevo",
+    body: "SUV",
+    fuel: "Gasolina",
+    transmission: "Automática",
+    photo: "assets/catalogo-tracker.jpg",
+    source: "https://www.autolartechevrolet.co/camionetas-y-crossovers/chevrolet-tracker-turbo-rs",
+    description: "SUV con motor turbo de inyección directa y caja automática de seis velocidades. La versión RS lleva rines negros y detalles deportivos en el interior.",
+    price: null
+  },
+  {
+    id: "spark-euv",
+    brand: "Chevrolet",
+    name: "Spark EUV",
+    condition: "Nuevo",
+    body: "SUV",
+    fuel: "Eléctrico",
+    transmission: "Automática",
+    photo: "assets/catalogo-spark.jpg",
+    source: "https://www.autolartechevrolet.co/electricos/chevrolet-spark-euv",
+    description: "SUV eléctrico compacto con baúl de apertura lateral, tres modos de conducción y pantalla multimedia de 10,1 pulgadas.",
+    price: null
+  },
+  {
+    id: "corolla-seg",
+    brand: "Toyota",
+    name: "Corolla SEG Hybrid",
+    condition: "Usado",
+    body: "Sedán",
+    fuel: "Híbrido",
+    transmission: "Automática",
+    year: 2024,
+    mileage: 22485,
+    photo: "assets/catalogo-corolla.jpg",
+    photoSource: "https://www.toyota.com.co/vehiculos/hibridos/corolla/galeria",
+    source: "https://autolarte.com.co/vehiculos-usados/toyota-corolla-12-fl-se-g-hybrid-tp-1800cc-7ab-abs-tc-ct-2024-ngw100/",
+    description: "Sedán híbrido de 1,8 litros. La unidad publicada por Autolarte figura en plata metálico y con 22.485 km. La imagen de Toyota es de referencia.",
+    price: 110900000
+  },
+  {
+    id: "colorado-z71",
+    brand: "Chevrolet",
+    name: "Colorado Z71",
+    condition: "Nuevo",
+    body: "Pick-up",
+    fuel: "Diésel",
+    transmission: "Automática",
+    year: 2026,
+    photo: "assets/catalogo-colorado.jpg",
+    source: "https://www.autolartechevrolet.co/pick-ups/all-new-colorado",
+    description: "Pick-up con tracción 4×4, motor turbodiésel y caja automática de ocho velocidades. La Z71 incorpora climatizador y conectividad OnStar.",
+    price: null
+  },
+  {
+    id: "kwid-outsider",
+    brand: "Renault",
+    name: "Kwid Outsider",
+    condition: "Usado",
+    body: "Hatchback",
+    fuel: "Gasolina",
+    transmission: "Manual",
+    year: 2023,
+    mileage: 43712,
+    photo: "assets/catalogo-kwid.jpg",
+    photoSource: "https://prensa.renault.com.co/prensa/el-nuevo-renault-kwid-llega-este-2022-con-diseno-moderno-tecnologico-deportivo-valiente-y-atrevido/",
+    source: "https://autolarte.com.co/vehiculos-usados/renault-kwid-outsider-mt-1000cc-12v-4ab-2023-lxn739/",
+    description: "Compacto de 1,0 litro con caja manual. Autolarte publicó una unidad blanca con 43.712 km. La foto de Renault ilustra el modelo Outsider.",
+    price: 39900000
+  },
+  {
+    id: "onix-rs",
+    brand: "Chevrolet",
+    name: "Onix RS Turbo",
+    condition: "Nuevo",
+    body: "Hatchback",
+    fuel: "Gasolina",
+    transmission: "Automática",
+    year: 2026,
+    photo: "assets/catalogo-onix.jpg",
+    source: "https://www.autolartechevrolet.co/carros/onix-turbo-hb-y-rs",
+    description: "Hatchback con motor turbo de 115 HP, rines de 16 pulgadas y baúl de hasta 303 litros. La versión RS incorpora detalles exteriores en negro.",
+    price: null
+  }
+];

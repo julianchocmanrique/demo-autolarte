@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#101923">
+  <meta name="description" content="Una propuesta de vitrina digital para Autolarte. Explora vehículos Chevrolet, usados multimarca y una demostración del seguimiento de taller.">
+  <meta property="og:title" content="Autolarte · Vitrina digital de demostración">
+  <meta property="og:description" content="Descubre nuevos, usados y el recorrido de tu vehículo por el taller.">
+  <meta property="og:image" content="https://julianchocmanrique.github.io/demo-autolarte/assets/hero.webp">
+  <title>Autolarte · Vitrina digital | Demo</title>
+  <link rel="preload" as="font" type="font/woff2" href="assets/barlow-700.woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/hero.webp" media="(min-width: 761px)">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="taller.css">
+  <script src="catalog.js" defer></script>
+  <script src="taller.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="top" id="inicio">
+    <div class="wrap top-inner">
+      <a href="#inicio" class="brand" aria-label="Autolarte, inicio"><img src="assets/autolarte-logo.webp" alt="Autolarte"></a>
+      <span class="demo-tag">Demo</span>
+      <nav id="site-nav" aria-label="Navegación principal">
+        <a href="#vitrina">Vehículos</a><a href="#taller">Mi taller</a><a href="#servicios">Servicios</a><a href="#sedes">Sedes</a>
+      </nav>
+      <a class="nav-contact" href="#contacto"><i data-icon="chat"></i><span>Contacto</span></a>
+      <button class="nav-toggle iconbtn" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Abrir menú"><i data-icon="menu"></i></button>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="hero" aria-labelledby="hero-title">
+      <picture class="hero-image"><source media="(max-width: 760px)" srcset="assets/hero-mobile.webp"><img src="assets/hero.webp" class="hero-img" alt="Chevrolet Suburban Z71 junto a un lago de montaña" fetchpriority="high"></picture>
+      <div class="hero-shade"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Chevrolet en Antioquia</p>
+          <h1 id="hero-title">Tu próximo<br><em>kilómetro.</em></h1>
+          <p class="hero-desc">Encuentra tu próximo carro y sigue su paso por el taller, desde el ingreso hasta la entrega.</p>
+          <div class="actions">
+            <a class="btn primary" href="#vitrina">Explorar vehículos</a>
+            <a class="btn ghost" href="#taller"><i data-icon="activity"></i> Mi taller</a>
+          </div>
+        </div>
+        <div class="photo-label"><span></span><span>Suburban Z71</span></div>
+      </div>
+    </section>
+    <div class="shortcuts" aria-label="Accesos directos">
+      <div class="wrap shortcut-grid">
+        <a href="#vitrina" data-quick="Nuevo"><i data-icon="car"></i><span>Vehículos nuevos</span></a>
+        <a href="#vitrina" data-quick="Usado"><i data-icon="key"></i><span>Usados multimarca</span></a>
+        <a href="https://autolarte.com.co/servicios/taller/" target="_blank" rel="noopener"><i data-icon="calendar"></i><span>Agendar taller</span></a>
+        <a href="#sedes"><i data-icon="pin"></i><span>Encontrar sede</span></a>
+      </div>
+    </div>
+    <section class="showroom section" id="vitrina" aria-labelledby="vitrina-title">
+      <div class="wrap">
+        <div class="catalog-head">
+          <div><p class="eyebrow"><span></span> Vitrina digital</p><h2 id="vitrina-title">Explora los vehículos.</h2></div>
+          <label class="search"><i data-icon="search"></i><input id="search" type="search" aria-label="Buscar por marca o modelo" placeholder="Buscar marca o modelo"></label>
+        </div>
+        <div class="filters">
+          <div class="pills" role="group" aria-label="Estado del vehículo">
+            <button type="button" data-filter="Todos" aria-pressed="true">Todos</button>
+            <button type="button" data-filter="Nuevo" aria-pressed="false">Nuevos</button>
+            <button type="button" data-filter="Usado" aria-pressed="false">Usados</button>
+          </div>
+          <button class="saved-filter" id="saved-filter" aria-pressed="false"><i data-icon="heart"></i> Guardados <span id="save-count">0</span></button>
+        </div>
+        <p id="result-count" class="sr-only" aria-live="polite"></p>
+        <div class="cards" id="cars"></div>
+        <div id="empty" class="empty" hidden><i data-icon="search"></i><h3>Sin coincidencias</h3><p id="empty-text"></p><button type="button" class="btn outline" id="reset">Ver todos los vehículos</button></div>
+        <p class="catalog-note">Selección de referencia. Confirma precio y disponibilidad con Autolarte.</p>
+        <noscript><p>Consulta los <a href="https://autolarte.com.co/usados/">usados de Autolarte</a> y la <a href="https://www.autolartechevrolet.co/">vitrina Chevrolet</a>.</p></noscript>
+      </div>
+    </section>
+    <section class="workshop section" id="taller" aria-labelledby="taller-title">
+      <div class="wrap workshop-grid">
+        <div class="shop-intro"><p class="eyebrow"><span></span> Mi taller · Demo</p><h2 id="taller-title">Tu vehículo,<br><em>paso a paso.</em></h2><p>Abre una orden de ejemplo, revisa la cotización y descubre en qué etapa del servicio está el vehículo.</p><a class="btn ghost" href="https://autolarte.com.co/servicios/taller/" target="_blank" rel="noopener"><i data-icon="calendar"></i> Agendar en Autolarte</a></div>
+        <div id="tracker"></div>
+      </div>
+    </section>
+    <section class="services section" id="servicios" aria-labelledby="servicios-title">
+      <div class="wrap service-grid">
+        <div class="editorial"><img src="assets/editorial.webp" alt="" loading="lazy"></div>
+        <div class="service-copy"><p class="eyebrow"><span></span> Servicios Autolarte</p><h2 id="servicios-title">Más allá de la vitrina.</h2>
+          <div class="service-links">
+            <a href="https://autolarte.com.co/venta/" target="_blank" rel="noopener"><i data-icon="key"></i><div><h3>Vende tu usado</h3><p>Solicita la valoración de tu vehículo.</p></div><i data-icon="external"></i></a>
+            <a href="https://autolarte.com.co/servicios/financiacion/" target="_blank" rel="noopener"><i data-icon="wallet"></i><div><h3>Financiación</h3><p>Revisa planes y consulta tus opciones de crédito.</p></div><i data-icon="external"></i></a>
+            <a href="https://autolarte.com.co/servicios/repuestos-y-autopartes/" target="_blank" rel="noopener"><i data-icon="tool"></i><div><h3>Repuestos y autopartes</h3><p>Consulta piezas para tu Chevrolet.</p></div><i data-icon="external"></i></a>
+            <a href="https://autolarte.com.co/servicios/seguros/" target="_blank" rel="noopener"><i data-icon="shield"></i><div><h3>Seguros</h3><p>Conoce las coberturas para tu vehículo.</p></div><i data-icon="external"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="locations section" id="sedes" aria-labelledby="sedes-title">
+      <div class="wrap location-grid">
+        <div><p class="eyebrow"><span></span> Antioquia</p><h2 id="sedes-title">Visita una sede.</h2><p class="section-desc">Elige una vitrina para ver su dirección, horario y ruta.</p><div class="branch-buttons" id="branches" role="group" aria-label="Seleccionar sede"></div></div>
+        <div id="branch-card" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+  <footer id="contacto">
+    <div class="wrap">
+      <div class="footer-main">
+        <div><p class="eyebrow"><span></span> Contacto</p><h2>Habla con Autolarte.</h2><p>Consulta por un vehículo, una visita a vitrina o un servicio de taller.</p></div>
+        <div class="footer-actions"><a class="btn primary" data-wa="Quisiera hablar con un asesor." href="https://wa.me/576044449545"><i data-icon="chat"></i> Escribir por WhatsApp</a><a class="tel" href="tel:+576044449545">Ventas · (604) 444 9545</a><a class="tel" href="tel:+576044443300">Servicio y repuestos · (604) 444 3300</a></div>
+      </div>
+      <div class="socials"><a href="https://www.instagram.com/autolarte/" target="_blank" rel="noopener"><i data-icon="instagram"></i> Instagram</a><a href="https://www.facebook.com/AutolarteChevrolet" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/user/AutolarteMed" target="_blank" rel="noopener">YouTube</a><a href="https://www.tiktok.com/@autolarte" target="_blank" rel="noopener">TikTok</a></div>
+      <div class="legal"><span>Demo independiente de diseño para Autolarte.</span><a href="https://autolarte.com.co/" target="_blank" rel="noopener">Sitio oficial de Autolarte</a></div>
+    </div>
+  </footer>
+  <dialog id="car-dialog" aria-labelledby="detail-title"><button id="close-dialog" class="dialog-x iconbtn" aria-label="Cerrar ficha"><i data-icon="x"></i></button><div id="detail"></div></dialog>
+</body>
+</html>
