@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Autolarte</title>
+  <rect width="128" height="128" rx="23" fill="#101923"/>
+  <g transform="translate(11 16)" fill="#fff">
+    <path d="M0 95 52 0h2l12 23Z"/>
+    <path d="m47 67 17-25-3 25Z"/>
+    <path d="M28 95 40 77h20l-2 18Z"/>
+    <path d="m73 36 33 59H78Z"/>
+  </g>
+</svg>
